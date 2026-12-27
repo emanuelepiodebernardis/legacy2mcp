@@ -1,9 +1,0 @@
-{
-  "name": "@legacy2mcp/search-bench",
-  "version": "0.1.0",
-  "type": "module",
-  "license": "Apache-2.0",
-  "dependencies": {
-    "minisearch": "^7.3.0"
-  }
-}
