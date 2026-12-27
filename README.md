@@ -4,7 +4,7 @@ A chat on a web site can only answer from what the site's tools return, and most
 MCP server, nobody left who knows the code. Legacy2MCP gives such a site a read only MCP server, starting from the
 traffic its own pages already produce, and connects it to [AI Connect](https://github.com/tensorpass/aiconnect).
 
-[![Watch the demo, 1 minute 50, with sound](demo/video.png)](demo/legacy2mcp-demo.mp4)
+[![Watch the demo, 1 minute 50, with sound](demo/video.png)](https://emanuelepiodebernardis.github.io/legacy2mcp/)
 
 ```
 site you own -> capture -> clean -> propose -> you review -> serve -> <aiconnect-chat mcp="...">
