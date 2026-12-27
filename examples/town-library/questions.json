@@ -1,0 +1,22 @@
+[
+  {"id":"q01","question":"Who wrote The Glass Orchard?","calls":[{"path":"/catalogue/search","args":{"words":"glass orchard"}},{"path":"/catalogue/item/104/the-glass-orchard","args":{}}],"answer":["Marion Teale"]},
+  {"id":"q02","question":"Which books or recordings by Marion Teale do you have?","calls":[{"path":"/catalogue/search","args":{"author":"Teale"}}],"answer":["The Glass Orchard","The Lighthouse Accounts"]},
+  {"id":"q03","question":"Do you have any DVD about the old railway?","calls":[{"path":"/catalogue/search","args":{"words":"railway","format":"DVD"}}],"answer":["Steam on the Branch Line"]},
+  {"id":"q04","question":"Is there a book about bees published before 2000?","calls":[{"path":"/catalogue/search","args":{"words":"bee","to":"1999"}}],"answer":["Bees of the Wrenford Valley"]},
+  {"id":"q05","question":"What is the shelf mark of Bees of the Wrenford Valley?","calls":[{"path":"/catalogue/item/117/bees-of-the-wrenford-valley","args":{}}],"answer":["595.79 PRY"]},
+  {"id":"q06","question":"Who reads the audiobook of The Lighthouse Accounts and how long is it?","calls":[{"path":"/catalogue/item/152/the-lighthouse-accounts","args":{}}],"answer":["Colin Ferris",["9 hours 20 minutes","9 hours and 20 minutes"]]},
+  {"id":"q07","question":"Can I borrow The Glass Orchard from Millfield today?","calls":[{"path":"/api/availability","args":{"item":"104"}}],"answer":[["2 copies","two copies"]]},
+  {"id":"q08","question":"When is The Glass Orchard due back at Harbour Street?","calls":[{"path":"/api/availability","args":{"item":"104"}}],"answer":[["4 January","January 4"]]},
+  {"id":"q09","question":"When does Marion Teale visit, and how much are tickets?","calls":[{"path":"/events/2026/12","args":{}}],"answer":[["19 December","December 19","19th of December"],["£4","4 pounds","4 £"]]},
+  {"id":"q10","question":"What is on for children interested in coding in January 2027?","calls":[{"path":"/events/2027/1","args":{}}],"answer":["Code Club",["21 January","January 21"]]},
+  {"id":"q11","question":"What time does Harbour Street close on Tuesdays?","calls":[{"path":"/hours","args":{}}],"answer":[["19.00","19:00","7 pm","7:00 pm"]]},
+  {"id":"q12","question":"How much does it cost to join if I don't live in the town?","calls":[{"path":"/membership","args":{}}],"answer":[["£18.00","£18","18 pounds"]]},
+  {"id":"q13","question":"How many items can I borrow and for how long?","calls":[{"path":"/membership","args":{}}],"answer":[["12 items","12"],["3 weeks","three weeks"]]},
+  {"id":"q14","question":"What is the email address of the children's librarian?","calls":[{"path":"/staff","args":{}}],"answer":["sofia.brandt@example.com"]},
+  {"id":"q15","question":"Quanto costa la multa per un libro in ritardo per un adulto?","calls":[{"path":"/membership","args":{}}],"answer":[["15p","15 p","15 pence","15 penny"]]},
+  {"id":"q16","question":"La biblioteca di Millfield è aperta il lunedì?","calls":[{"path":"/hours","args":{}}],"answer":[["Closed","chiusa","chiuso","non è aperta"]]},
+  {"id":"q17","question":"Quels sont les événements à la bibliothèque le 3 décembre 2026 ?","calls":[{"path":"/events/2026/12","args":{}}],"answer":["Rhyme Time",["10:30","10h30","10 h 30"]]},
+  {"id":"q18","question":"Combien coûte une réservation ?","calls":[{"path":"/membership","args":{}}],"answer":[["60p","60 p","60 pence"]]},
+  {"id":"q19","question":"¿Cuántas fotografías tiene la colección de historia local?","calls":[{"path":"/local-history","args":{}}],"answer":["240"]},
+  {"id":"q20","question":"Von wem ist das Buch The Quiet Harbour, und aus welchem Jahr ist es?","calls":[{"path":"/catalogue/search","args":{"words":"quiet harbour"}}],"answer":["Greta Lindqvist","1990"]}
+]

@@ -1,0 +1,12 @@
+{
+  "name": "@legacy2mcp/providers",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "^0.1.27"
+  }
+}
