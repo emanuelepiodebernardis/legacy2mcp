@@ -8,7 +8,7 @@
     {
       "name": "get_book",
       "title": "Get book",
-      "description": "Read one book: author, price, number of pages and reader reviews. Call search_books first when you do not have its id.",
+      "description": "Read one book: author, price and number of pages. Call search_books first when you do not have its id.",
       "approved": true,
       "write": false,
       "request": {

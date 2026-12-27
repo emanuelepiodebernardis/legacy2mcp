@@ -79,9 +79,9 @@ f45c26b). It withholds what visitors write, such as reviews, by default.
 
 It is behind in Chinese on MLQA, and its index is larger. [Method, intervals and limits](packages/search-bench).
 
-**Which models.** The answers and security runs used a free gateway that chose among Nemotron 3.5 Lightning 30B,
-gpt-oss-120b and Gemini 3.5 Flash Lite; each result names the model that answered. The comparison of Claude, GPT and
-Gemini has not been run.
+**Which models.** The first answer runs used a free gateway that chose among Nemotron 3.5 Lightning 30B,
+gpt-oss-120b and Gemini 3.5 Flash Lite; each result names the model that answered. Claude, GPT and Gemini were run on
+the bookshop as above, with the cheapest model of each.
 
 ## Licence
 
